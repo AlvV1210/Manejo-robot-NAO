@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+logs/*.log
+config/local_paths.py
+.vscode/.ropeproject
+*.crg.bak

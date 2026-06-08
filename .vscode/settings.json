@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "C:\\Python27\\python.exe",
+    "python.languageServer": "Jedi",
+    "python.linting.enabled": false,
+    "python.analysis.typeCheckingMode": "off",
+    "python.terminal.activateEnvironment": false
+}

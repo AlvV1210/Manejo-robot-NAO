@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "NAO Main",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/main.py",
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder};${workspaceFolder}/scripts;C:/Users/ALVARO/Downloads/choregraphe-suite-2.8.7.4-win64-vs2015/choregraphe-suite-2.8.7.4-win64-vs2015/lib",
+                "PATH": "C:/Users/ALVARO/Downloads/choregraphe-suite-2.8.7.4-win64-vs2015/choregraphe-suite-2.8.7.4-win64-vs2015/bin;${env:PATH}"
+            }
+        }
+    ]
+}
